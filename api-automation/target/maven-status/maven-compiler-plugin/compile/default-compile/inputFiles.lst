@@ -1,0 +1,9 @@
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/adapter/UserAdapter.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/controller/UserController.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/dao/UserDAO.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/federation/model/FederationRequest.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/federation/model/FederationResponse.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/model/UserRequest.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/model/UserResponse.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/service/UserService.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation/src/main/java/com/company/api/tests/UserApiTest.java

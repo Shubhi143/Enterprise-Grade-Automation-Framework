@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "ruleEngineData": {
+      "type": "object",
+      "properties": {
+        "profiles": {
+          "type": "array",
+          "items": { "type": "object" }
+        }
+      },
+      "required": ["profiles"]
+    },
+    "userData": {
+      "type": "object",
+      "properties": {
+        "profiles": {
+          "type": "array",
+          "items": { "type": "object" }
+        }
+      },
+      "required": ["profiles"]
+    },
+    "staticEngine": {
+      "type": "object"
+    }
+  },
+  "required": ["ruleEngineData", "userData"]
+} 

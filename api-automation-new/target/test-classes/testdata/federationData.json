@@ -1,0 +1,29 @@
+[
+  {
+    "primaryIds": [
+      { 
+        "id": "919205320802", 
+        "type": "SI", 
+        "customAttributes": { "key": "ck_gender" },
+        "status": "ACTIVE",
+        "createdDate": "2024-01-01",
+        "updatedDate": "2024-01-01"
+      },
+      { 
+        "id": "9818550436", 
+        "type": "RTN",
+        "customAttributes": {},
+        "status": "ACTIVE",
+        "createdDate": "2024-01-01",
+        "updatedDate": "2024-01-01"
+      }
+    ],
+    "source": "TEST_SOURCE",
+    "clientName": "TEST_CLIENT",
+    "version": "1.0",
+    "metadata": {
+      "test": true,
+      "environment": "test"
+    }
+  }
+] 

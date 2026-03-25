@@ -1,0 +1,12 @@
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/base/BaseApiTest.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/base/BaseMobileTest.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/base/BaseWebTest.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/config/ConfigManager.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/data/ExcelDataLoader.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/data/JsonDataLoader.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/driver/AppiumDriverFactory.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/driver/WebDriverFactory.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/logging/CustomLoggerFactory.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/reporting/AllureManager.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/utils/RetryAnalyzer.java
+/Users/B0330207/Downloads/unified-automation-framework/common-utils/src/main/java/com/company/common/utils/ScreenshotUtil.java

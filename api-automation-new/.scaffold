@@ -1,0 +1,33 @@
+# Directory and file scaffold for api-automation-new
+src/
+  main/
+    java/
+      model/
+        FederationRequest.java
+        FederationResponse.java
+      service/
+        FederationService.java
+      controller/
+        FederationController.java
+      adapter/
+        FederationApiAdapter.java
+        OptimusApiAdapter.java
+      config/
+        ConfigManager.java
+      utils/
+        LoggerUtil.java
+        RetryAnalyzer.java
+        AllureUtil.java
+        JsonDiffUtil.java
+        SchemaValidator.java
+    resources/
+      config/
+        config.properties
+        logback.xml
+  test/
+    java/
+      FederationTests.java
+    resources/
+      testdata/
+        federationData.json
+      testng.xml 

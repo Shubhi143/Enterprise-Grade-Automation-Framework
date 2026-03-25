@@ -1,0 +1,17 @@
+dao/FederationDAO.class
+model/FederationRequest$PrimaryId.class
+utils/SchemaValidator.class
+controller/FederationController.class
+model/FederationResponse.class
+model/FederationRequest.class
+model/FederationResponse$Profile.class
+service/FederationService.class
+utils/ResponseMapper.class
+adapter/OptimusApiAdapter.class
+utils/JsonDiffUtil.class
+model/FederationResponse$UserData.class
+model/FederationResponse$StaticEngine.class
+config/ConfigManager.class
+utils/LoggerUtil.class
+adapter/FederationApiAdapter.class
+model/FederationResponse$RuleEngineData.class

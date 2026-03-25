@@ -1,0 +1,78 @@
+[
+  {
+    "description": "Valid SI and RTN → Full Federation Profile Merge",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI" },
+      { "id": "9818550436", "type": "RTN" }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Valid SI Only → Partial Federation Profile",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI" }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Valid RTN Only → Partial Federation Profile",
+    "primaryIds": [
+      { "id": "9818550436", "type": "RTN" }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Gender Merge Priority → Rule Engine Overrides Optimus",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI", "customAttributes": { "gender": "Male" } },
+      { "id": "9818550436", "type": "RTN", "customAttributes": { "gender": "Female" } }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Cohort Merge Validation",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI", "customAttributes": { "cohort": "A" } },
+      { "id": "9818550436", "type": "RTN", "customAttributes": { "cohort": "B" } }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "NBA Content Merge",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI", "customAttributes": { "nba": "offer1" } },
+      { "id": "9818550436", "type": "RTN", "customAttributes": { "nba": "offer2" } }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Device Mapping Validation",
+    "primaryIds": [
+      { "id": "9818550436", "type": "RTN", "customAttributes": { "device_name": "Pixel", "device_type": "Android", "imei": "1234567890" } }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Circle Consistency Check",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI", "customAttributes": { "circle": "DEL" } },
+      { "id": "9818550436", "type": "RTN", "customAttributes": { "circle": "DEL" } }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Duplicate ID De-duplication",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI" },
+      { "id": "919205320802", "type": "SI" }
+    ],
+    "expectedStatus": 200
+  },
+  {
+    "description": "Custom Attributes Should Be Preserved",
+    "primaryIds": [
+      { "id": "919205320802", "type": "SI", "customAttributes": { "customKey": "customValue" } }
+    ],
+    "expectedStatus": 200
+  }
+] 

@@ -1,0 +1,13 @@
+com/company/api/controller/UserController.class
+com/company/api/adapter/UserAdapter.class
+com/company/api/federation/model/FederationResponse$RuleEngineData.class
+com/company/api/federation/model/FederationResponse$UserData.class
+com/company/api/model/UserResponse.class
+com/company/api/dao/UserDAO.class
+com/company/api/service/UserService.class
+com/company/api/federation/model/FederationResponse.class
+com/company/api/tests/UserApiTest.class
+com/company/api/federation/model/FederationRequest$PrimaryId.class
+com/company/api/federation/model/FederationRequest.class
+com/company/api/federation/model/FederationResponse$Profile.class
+com/company/api/model/UserRequest.class

@@ -1,0 +1,13 @@
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/adapter/FederationApiAdapter.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/adapter/OptimusApiAdapter.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/config/ConfigManager.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/controller/FederationController.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/dao/FederationDAO.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/model/FederationRequest.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/model/FederationResponse.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/service/FederationService.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/utils/AllureUtil.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/utils/JsonDiffUtil.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/utils/LoggerUtil.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/utils/ResponseMapper.java
+/Users/B0226036/IdeaProjects/unified-automation-framework/api-automation-new/src/main/java/utils/SchemaValidator.java

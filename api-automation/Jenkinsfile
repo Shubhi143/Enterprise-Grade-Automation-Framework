@@ -1,0 +1,23 @@
+pipeline {
+    agent any
+    environment {
+        MAVEN_OPTS = '-Dmaven.test.failure.ignore=true'
+    }
+    stages {
+        stage('Build & Test') {
+            steps {
+                sh 'mvn clean test -Pallure'
+            }
+        }
+        stage('Allure Report') {
+            steps {
+                allure includeProperties: false, jdk: '', results: [[path: 'target/allure-results']]
+            }
+        }
+    }
+    post {
+        always {
+            archiveArtifacts artifacts: '**/target/allure-results/**', allowEmptyArchive: true
+        }
+    }
+} 

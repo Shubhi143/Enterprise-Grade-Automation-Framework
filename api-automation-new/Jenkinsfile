@@ -1,0 +1,45 @@
+pipeline {
+    agent any
+    environment {
+        MAVEN_OPTS = '-Dmaven.test.failure.ignore=false'
+        ALLURE_RESULTS = 'api-automation-new/target/allure-results'
+        ALLURE_REPORT = 'api-automation-new/target/allure-report'
+    }
+    parameters {
+        string(name: 'ENV', defaultValue: 'qa', description: 'Test environment (dev/qa/prod)')
+    }
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+        stage('Build') {
+            steps {
+                sh 'mvn clean compile -pl api-automation-new'
+            }
+        }
+        stage('Test') {
+            steps {
+                sh "mvn test -pl api-automation-new -Denv=${params.ENV}"
+            }
+            post {
+                always {
+                    junit 'api-automation-new/target/surefire-reports/*.xml'
+                    allure includeProperties: false, jdk: '', results: [[path: 'api-automation-new/target/allure-results']]
+                }
+            }
+        }
+        stage('Allure Report') {
+            steps {
+                sh 'mvn allure:report -pl api-automation-new'
+                publishHTML(target: [allowMissing: false, alwaysLinkToLastBuild: true, keepAll: true, reportDir: 'api-automation-new/target/allure-report', reportFiles: 'index.html', reportName: 'Allure Report'])
+            }
+        }
+    }
+    post {
+        always {
+            cleanWs()
+        }
+    }
+} 

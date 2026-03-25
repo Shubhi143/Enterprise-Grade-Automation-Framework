@@ -1,0 +1,1 @@
+{"primaryIds":[{"id":"9818550436","type":"RTN","customAttributes":{"device_name":"Pixel","device_type":"Android","imei":"1234567890"}}]}

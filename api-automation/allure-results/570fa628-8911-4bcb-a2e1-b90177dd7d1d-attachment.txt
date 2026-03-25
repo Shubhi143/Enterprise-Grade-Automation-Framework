@@ -1,0 +1,1 @@
+{"primaryIds":[{"id":"919205320802","type":"SI","customAttributes":{"nba":"offer1"}},{"id":"9818550436","type":"RTN","customAttributes":{"nba":"offer2"}}]}
