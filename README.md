@@ -1,4 +1,4 @@
-# Unified Test Automation Framework
+# Enterprise-Grade-Automation-Framework
 
 A modular, enterprise-grade automation framework for Web, Mobile, and API testing.
 
@@ -18,5 +18,5 @@ A modular, enterprise-grade automation framework for Web, Mobile, and API testin
 ## Structure
 - `src/main/java` for reusable logic
 - `src/test/java` for test execution # Enterprise-Grade-Automation-Framework
-# Enterprise-Grade-Automation-Framework
+
 # Enterprise-Grade-Automation-Framework
