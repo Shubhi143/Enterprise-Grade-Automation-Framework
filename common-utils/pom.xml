@@ -24,6 +24,8 @@
             <artifactId>java-client</artifactId>
             <version>8.5.0</version>
         </dependency>
+
+        
         <!-- TestNG (main scope, not test) -->
         <dependency>
             <groupId>org.testng</groupId>
